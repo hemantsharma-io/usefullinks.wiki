@@ -1,5 +1,8 @@
 ### Dockerfile to create a asp.net core application's docker image from published folder contents
 
+#### OpenLDAP container
+https://hub.docker.com/r/bitnami/openldap/
+
 ```yml
 FROM mcr.microsoft.com/dotnet/sdk:6.0 as runtime
 WORKDIR /abc
