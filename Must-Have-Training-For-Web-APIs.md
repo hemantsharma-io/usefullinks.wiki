@@ -1,0 +1,6 @@
+### Security
+
+### Configuration
+[How to Bind hierarchical configuration data using the options pattern](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-6.0#bind-hierarchical-configuration-data-using-the-options-pattern) - This is useful in usecases where simple key value pair aren't helpful.
+
+###
